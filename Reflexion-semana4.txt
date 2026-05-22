@@ -1,0 +1,5 @@
+¿Por qué es importante que las comunidades o iniciativas
+ciudadanas puedan construir herramientas tecnológicas propias utilizando tecnologías abiertas como Node.js?
+Respuesta: En el ambito educativo para todas las comunidades siempre es importante el aprendizaje adicional que este tipo 
+de tecnologias puede brindar para manejar temas de estudio y aptitudes aplicadas para generar cambios y desarrollos a niveles
+estructurales y mejoras mayores para las comunidades que pueden ser manejados al momento de generar este tipo de procesos.
